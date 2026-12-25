@@ -1,0 +1,4 @@
+interface:
+  display_name: "科研绘图"
+  short_description: "按本次语言和用途绘制科研图，用分支、回路和共用对象表达真实关系"
+  default_prompt: "请用 $research-figures 按我这次的语言和用途画科研图。用图中位置和连线解释关键差别，保留技术关系和手改内容。"

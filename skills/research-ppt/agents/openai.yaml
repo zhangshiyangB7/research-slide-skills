@@ -1,0 +1,4 @@
+interface:
+  display_name: "科研 PPT 制作"
+  short_description: "按用途和语言制作科研幻灯片，图解关键关系，按内容试排字号，避免逐句罗列"
+  default_prompt: "请用 $research-ppt 按本次用途和语言制作科研 PPT，保留关键证据和论文原图。让图直接说明关键关系，减少逐行罗列，内容少的页放大主体和同级文字，不加小字脚注。绘图联用 $research-figures。"
